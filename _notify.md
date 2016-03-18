@@ -11,7 +11,7 @@
 ```
 SUCCESSS = 1 #通知成功
 NO_USER = 2 #无用户信息需要下一步
-UNLOGIN = 0 #
-NO_PHONE = -2
-LIMITED = -3
+UNLOGIN = 0 #需要登录
+NO_PHONE = -2 #需要绑定手机
+LIMITED = -3 #禁止发布
 ```
